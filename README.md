@@ -1,4 +1,4 @@
-## Eidnan Shah, AI architect and ML engineer for payments
+## Eidnan Shah | AI Architect & ML Engineer | Stripe, Square and Plaid payments
 
 I build AI and payment features from first plan to production, or add them to the product you already have.
 Client work since 2011, including 4,105 hours on a live business payments platform.
