@@ -4,10 +4,9 @@ I build AI and payment features from first plan to production, or add them to th
 Client work since 2011, including 4,105 hours on a live business payments platform.
 Stripe, Square and Plaid payments, plus AI features for fintech and SaaS teams.
 
-<a href="https://demo.eidnanshah.com"><img src="assets/profile-banner.png" width="830" alt="My live demo of payments and AI features, with sample data in test mode"></a>
+<a href="https://demo.eidnanshah.com"><img src="assets/profile-banner.png" width="830" alt="My live demo of payments and AI features, in test mode"></a>
 
-- **Live demo:** [demo.eidnanshah.com](https://demo.eidnanshah.com) (sample data, test mode)
-- **2-minute walkthrough:** [youtu.be/oA-SKo6TloM](https://youtu.be/oA-SKo6TloM)
+- **Live demo:** [demo.eidnanshah.com](https://demo.eidnanshah.com) (test mode)
 - **Site:** [eidnanshah.com](https://eidnanshah.com)
 - **Send your requirements:** [eidnanshah.com/contact](https://eidnanshah.com/contact)
 - **LinkedIn:** [in/eidnanshah](https://www.linkedin.com/in/eidnanshah)
